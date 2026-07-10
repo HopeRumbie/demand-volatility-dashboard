@@ -28,10 +28,10 @@ Safety Stock chart.
 
 This dashboard enables inventory managers to:
 
-• Identify high-risk SKUs (Stock Keeping Units) before stockouts occur.
-• Adjust safety stock based on historical demand variability.
-• Quantify the impact of promotions on inventory requirements.
-• Prioritize inventory investments using data rather than fixed reorder rules.
+- Identify high-risk SKUs (Stock Keeping Units) before stockouts occur.
+- Adjust safety stock based on historical demand variability.
+- Quantify the impact of promotions on inventory requirements.
+- Prioritize inventory investments using data rather than fixed reorder rules.
 ## Methodology
 - **Safety Stock formula:** Z-score (1.65, 95% service level) × demand 
   standard deviation × √(lead time in days). Lead time assumed at 7 days.
